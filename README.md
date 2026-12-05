@@ -14,7 +14,7 @@
 --------------------------------------------
 📫 danielcarneiro@dmcsystemsp.info
 
-[<img src="https://img.shields.io/badge/linkedin-%230077B5.svg?&style=for-the-badge&logo=linkedin&logoColor=white" />](https://br.linkedin.com/in/daniel-dmcsystem)
+[<img src="https://img.shields.io/badge/linkedin-%230077B5.svg?&style=for-the-badge&logo=linkedin&logoColor=white" />](https://br.linkedin.com/in/daniel-moura-carneiro-761b30453)
 <a href="https://www.instagram.com/danieldmcsystemsp" target="_blank">
   <img src="https://img.shields.io/badge/Instagram-E4405F?style=for-the-badge&logo=instagram&logoColor=white" alt="Instagram" />
 </a>
